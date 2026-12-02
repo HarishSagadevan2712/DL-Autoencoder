@@ -31,9 +31,9 @@ Visualization and Analysis
 
 ## PROGRAM
 
-### Name:CHARUMATHI A
+### Name:HARISH S
 
-### Register Number:212224230045
+### Register Number:212224110022
 
 ```python
 # Autoencoder for Image Denoising using PyTorch
